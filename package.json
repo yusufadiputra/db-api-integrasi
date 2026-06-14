@@ -1,0 +1,13 @@
+{
+  "name": "db-api-integrasi",
+  "version": "1.0.0",
+  "description": "API Integrasi Data - MK Integrasi Data 2026",
+  "type": "module",
+  "scripts": {
+    "seed": "node lib/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mongodb": "^6.5.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/jurusan", "destination": "/api/jurusan/index.js" },
+    { "source": "/api/kelas", "destination": "/api/kelas/index.js" },
+    { "source": "/api/mata-kuliah", "destination": "/api/mata-kuliah/index.js" },
+    { "source": "/api/ruangan", "destination": "/api/ruangan/index.js" }
+  ]
+}
